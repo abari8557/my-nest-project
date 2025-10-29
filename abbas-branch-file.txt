@@ -1,1 +1,2 @@
 Adding a line of text to test workingtree branch technique.
+Adding second line of code.
